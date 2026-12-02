@@ -16,6 +16,7 @@
         <property name="format_sql">false</property>
         
         <!-- Mapeo de las clases -->
-        <mapping class="castellet.dam.m12.uf2.hibernate.User"/>
+        <mapping class="dam.castellet2627.Esport"/>
+        <mapping class="dam.castellet2627.Atleta"/>
     </session-factory>
-</hibernate-configuration>
+</hibernate-configuration> 
